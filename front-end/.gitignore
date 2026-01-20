@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+.vite
+
+*.mp4
+*.mov
+*.avi
